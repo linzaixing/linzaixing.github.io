@@ -1,15 +1,14 @@
-// 站名、个人信息、项目和文章都在这里维护。填写真实内容后，将对应 placeholder 改为 false。
+// 站名、个人信息、项目和文章都在这里维护。发布正式条目后，将该条的 placeholder 改为 false。
 const SITE_CONTENT = {
   name: '手边档案',
-  englishName: 'FIELDNOTES',
-  edition: 'VOL. 01',
-  heroLines: ['做过的项目，', '学到的事。'],
   intro: '记录从想法到成品的过程，留住下次还用得上的经验。',
   profile: {
     name: '姓名待补充',
-    placeholder: true,
     bio: '这里会放一段个人介绍：我在做什么、对什么好奇，以及为什么开始记录这些过程。',
+    contact: '',
+    portrait: '',
     focus: '近期关注的主题和手头项目待补充。',
+    experience: '',
     links: [
       { label: 'GitHub', url: '' },
       { label: '邮件', url: '' },
