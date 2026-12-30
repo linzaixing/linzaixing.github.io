@@ -1,0 +1,86 @@
+// 站名、个人信息、项目和文章都在这里维护。填写真实内容后，将对应 placeholder 改为 false。
+const SITE_CONTENT = {
+  name: '手边档案',
+  englishName: 'FIELDNOTES',
+  edition: 'VOL. 01',
+  heroLines: ['做过的项目，', '学到的事。'],
+  intro: '记录从想法到成品的过程，留住下次还用得上的经验。',
+  profile: {
+    name: '姓名待补充',
+    placeholder: true,
+    bio: '这里会放一段个人介绍：我在做什么、对什么好奇，以及为什么开始记录这些过程。',
+    focus: '近期关注的主题和手头项目待补充。',
+    links: [
+      { label: 'GitHub', url: '' },
+      { label: '邮件', url: '' },
+    ],
+  },
+  entries: [
+    {
+      id: 'first-prototype',
+      type: 'projects',
+      title: '从想法到第一个原型',
+      summary: '给一次从零开始的制作留个位置：从最初的草图，到第一次能动起来的版本。',
+      tags: ['原型制作', '设计迭代'],
+      date: '',
+      placeholder: true,
+      sections: [
+        { title: '项目起点', paragraphs: ['这里会记录最初想解决的问题，以及决定动手的原因。'] },
+        { title: '制作过程', paragraphs: ['这里会补充草图、原型和关键改动，留下每一轮选择的依据。'] },
+        { title: '最后的样子', paragraphs: ['这里会补充成果、仍待解决的问题和下一步。'] },
+      ],
+    },
+    {
+      id: 'small-workflow-tool',
+      type: 'projects',
+      title: '给重复工作做个小工具',
+      summary: '预留一份日常工具的项目记录：问题从哪里来，做到了哪一步，又有哪些取舍。',
+      tags: ['效率工具'],
+      date: '',
+      placeholder: true,
+      sections: [
+        { title: '原来的做法', paragraphs: ['这里会说明哪些动作在重复发生，以及最想省掉哪一步。'] },
+        { title: '工具与取舍', paragraphs: ['这里会记录工具如何使用、适用范围，以及哪些功能留到以后。'] },
+      ],
+    },
+    {
+      id: 'prototype-retrospective',
+      type: 'notes',
+      title: '一次原型迭代的复盘',
+      summary: '记录哪里绕了弯、哪些判断值得保留，以及下一轮会怎么做。',
+      tags: ['设计迭代', '复盘'],
+      date: '',
+      placeholder: true,
+      sections: [
+        { title: '发生了什么', paragraphs: ['这里会补充当时的目标、遇到的问题和做出的选择。'] },
+        { title: '下次怎么做', paragraphs: ['这里会留下可以复用的判断，以及需要重新验证的假设。'] },
+      ],
+    },
+    {
+      id: 'debugging-notes',
+      type: 'notes',
+      title: '把排查过程写下来',
+      summary: '给问题排查留一份可回看的记录：现象、验证过程和最终解决办法。',
+      tags: ['方法笔记'],
+      date: '',
+      placeholder: true,
+      sections: [
+        { title: '现象与线索', paragraphs: ['这里会描述问题是如何出现的，以及最有用的线索。'] },
+        { title: '验证与结论', paragraphs: ['这里会补充试过的方法与结果，方便下次遇到类似问题时查阅。'] },
+      ],
+    },
+    {
+      id: 'things-to-keep',
+      type: 'notes',
+      title: '值得留下的工作习惯',
+      summary: '收集那些做过几次以后，发现确实能省时间、少返工的小习惯。',
+      tags: ['方法笔记', '效率工具'],
+      date: '',
+      placeholder: true,
+      sections: [
+        { title: '什么时候有用', paragraphs: ['这里会补充使用场景，以及值得尝试这个做法的原因。'] },
+        { title: '如何开始', paragraphs: ['这里会记录最小可行的做法和容易被忽略的细节。'] },
+      ],
+    },
+  ],
+};
